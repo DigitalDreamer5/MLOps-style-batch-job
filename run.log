@@ -1,0 +1,13 @@
+2026-05-09T13:34:05  INFO      ============================================================
+2026-05-09T13:34:05  INFO      Job START — input=data.csv | config=config.yaml | output=metrics.json
+2026-05-09T13:34:05  INFO      Config loaded  — seed=42 | window=5 | version=v1
+2026-05-09T13:34:05  DEBUG     numpy random seed set to 42
+2026-05-09T13:34:05  INFO      Dataset loaded — 10000 rows | 7 columns | columns=['timestamp', 'open', 'high', 'low', 'close', 'volume_btc', 'volume_usd']
+2026-05-09T13:34:05  INFO      Computing rolling mean (window=5)…
+2026-05-09T13:34:05  INFO      Rolling mean computed — window=5 | warm-up rows (NaN)=4
+2026-05-09T13:34:05  INFO      Generating binary signal…
+2026-05-09T13:34:05  INFO      Signal generated — 1s=4989 | 0s=5011 | NaN-warm-up rows set to 0
+2026-05-09T13:34:05  INFO      Metrics summary — rows_processed=10000 | signal_rate=0.4989 | latency_ms=17
+2026-05-09T13:34:05  INFO      Metrics written to 'metrics.json'
+2026-05-09T13:34:05  INFO      Job END — status=success
+2026-05-09T13:34:05  INFO      ============================================================
